@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'menulateral.dart';
 
 class Pantalla5 extends StatelessWidget {
   const Pantalla5({super.key});
@@ -9,6 +10,7 @@ class Pantalla5 extends StatelessWidget {
       appBar: AppBar(
         title: const Text('Cinco imágenes'),
       ),
+      drawer: const MenuLateral(),
       body: SingleChildScrollView(
         child: Column(
           children: [

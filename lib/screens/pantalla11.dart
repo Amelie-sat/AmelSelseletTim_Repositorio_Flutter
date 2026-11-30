@@ -6,6 +6,7 @@ import 'ejercicio11/biografia_perfil.dart';
 import 'ejercicio11/botones_perfil.dart';
 import 'ejercicio11/historias_destacadas.dart';
 import 'ejercicio11/publicaciones_perfil.dart';
+import 'menulateral.dart';
 
 class Pantalla11 extends StatelessWidget {
   const Pantalla11({super.key});
@@ -27,6 +28,7 @@ class Pantalla11 extends StatelessWidget {
           backgroundColor: Colors.black,
           foregroundColor: Colors.white,
         ),
+        drawer: const MenuLateral(),
         body: SingleChildScrollView(
           child: Column(
             children: [

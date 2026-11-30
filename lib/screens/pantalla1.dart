@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'menulateral.dart';
 
 class Pantalla1 extends StatelessWidget {
   const Pantalla1({super.key});
@@ -10,6 +11,7 @@ class Pantalla1 extends StatelessWidget {
       appBar: AppBar(
         title: const Text('Mis datos'),
       ),
+      drawer: const MenuLateral(),
       body: Center(
         child: Padding(
           padding: const EdgeInsets.all(20),

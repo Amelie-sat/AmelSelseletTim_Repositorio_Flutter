@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'menulateral.dart';
 
 class Pantalla10 extends StatefulWidget {
   const Pantalla10({super.key});
@@ -34,6 +35,7 @@ class _Pantalla10State extends State<Pantalla10> {
       appBar: AppBar(
         title: const Text('Contador de clics'),
       ),
+      drawer: const MenuLateral(),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'screens/menulateral.dart';
+import 'screens.dart';
 
 void main() {
   runApp(const MyApp());
@@ -11,17 +11,23 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Aplicación con drawer',
+      title: 'Mi aplicación Flutter',
       debugShowCheckedModeBanner: false,
-      home: Scaffold(
-        appBar: AppBar(
-          title: const Text('Aplicación con drawer'),
-        ),
-        drawer: const MenuLateral(),
-        body: const Center(
-          child: Text('En el menú verás las pantallas'),
-        ),
-      ),
+      initialRoute: '/',
+      routes: {
+        '/': (context) => const HomeScreen(),
+        '/pantalla1': (context) => const Pantalla1(),
+        '/pantalla2': (context) => const Pantalla2(),
+        '/pantalla3': (context) => const Pantalla3(),
+        '/pantalla4': (context) => const Pantalla4(),
+        '/pantalla5': (context) => const Pantalla5(),
+        '/pantalla6': (context) => const Pantalla6(),
+        '/pantalla7': (context) => const Pantalla7(),
+        '/pantalla8': (context) => const Pantalla8(),
+        '/pantalla9': (context) => const Pantalla9(),
+        '/pantalla10': (context) => const Pantalla10(),
+        '/pantalla11': (context) => const Pantalla11(),
+      },
     );
   }
 }

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'menulateral.dart';
 
 class Pantalla6 extends StatelessWidget {
   const Pantalla6({super.key});
@@ -8,6 +9,7 @@ class Pantalla6 extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('Fuentes y textos')),
+      drawer: const MenuLateral(),
       body: Column(
         children: [
           // Primera fila

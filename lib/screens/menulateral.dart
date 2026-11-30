@@ -1,16 +1,5 @@
-import 'package:flutter/material.dart';
 
-import 'pantalla1.dart';
-import 'pantalla2.dart';
-import 'pantalla3.dart';
-import 'pantalla4.dart';
-import 'pantalla5.dart';
-import 'pantalla6.dart';
-import 'pantalla7.dart';
-import 'pantalla8.dart';
-import 'pantalla9.dart';
-import 'pantalla10.dart';
-import 'pantalla11.dart';
+import 'package:flutter/material.dart';
 
 class MenuLateral extends StatelessWidget {
   const MenuLateral({super.key});
@@ -22,14 +11,22 @@ class MenuLateral extends StatelessWidget {
         padding: EdgeInsets.zero,
         children: [
           const SizedBox(height: 50),
+
+          ListTile(
+            leading: const Icon(Icons.home),
+            title: const Text('Inicio'),
+            onTap: () {
+              Navigator.of(context).pop();
+              Navigator.pushNamed(context, '/');
+            },
+          ),
+
           ListTile(
             leading: const Icon(Icons.person),
             title: const Text('1. Mis datos'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(builder: (context) => const Pantalla1()),
-              );
+              Navigator.pushNamed(context, '/pantalla1');
             },
           ),
 
@@ -38,9 +35,7 @@ class MenuLateral extends StatelessWidget {
             title: const Text('2. Mi foto'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(builder: (context) => const Pantalla2()),
-              );
+              Navigator.pushNamed(context, '/pantalla2');
             },
           ),
 
@@ -49,9 +44,7 @@ class MenuLateral extends StatelessWidget {
             title: const Text('3. Tres fotos'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(builder: (context) => const Pantalla3()),
-              );
+              Navigator.pushNamed(context, '/pantalla3');
             },
           ),
 
@@ -60,9 +53,7 @@ class MenuLateral extends StatelessWidget {
             title: const Text('4. Cinco iconos'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(builder: (context) => const Pantalla4()),
-              );
+              Navigator.pushNamed(context, '/pantalla4');
             },
           ),
 
@@ -71,9 +62,7 @@ class MenuLateral extends StatelessWidget {
             title: const Text('5. Cinco imágenes'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(builder: (context) => const Pantalla5()),
-              );
+              Navigator.pushNamed(context, '/pantalla5');
             },
           ),
 
@@ -82,9 +71,7 @@ class MenuLateral extends StatelessWidget {
             title: const Text('6. Fuentes y textos'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(builder: (context) => const Pantalla6()),
-              );
+              Navigator.pushNamed(context, '/pantalla6');
             },
           ),
 
@@ -93,9 +80,7 @@ class MenuLateral extends StatelessWidget {
             title: const Text('7. Tres imágenes iguales'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(builder: (context) => const Pantalla7()),
-              );
+              Navigator.pushNamed(context, '/pantalla7');
             },
           ),
 
@@ -104,29 +89,25 @@ class MenuLateral extends StatelessWidget {
             title: const Text('8. Pirámide de imágenes'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(builder: (context) => const Pantalla8()),
-              );
+              Navigator.pushNamed(context, '/pantalla8');
             },
           ),
+
           ListTile(
             leading: const Icon(Icons.flight),
             title: const Text('9. Reto Zona de aterrizaje'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(builder: (context) => const Pantalla9()),
-              );
+              Navigator.pushNamed(context, '/pantalla9');
             },
           ),
+
           ListTile(
             leading: const Icon(Icons.calculate),
             title: const Text('10. Contador'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(builder: (context) => const Pantalla10()),
-              );
+              Navigator.pushNamed(context, '/pantalla10');
             },
           ),
 
@@ -135,9 +116,7 @@ class MenuLateral extends StatelessWidget {
             title: const Text('11. Instagram'),
             onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(
-                MaterialPageRoute(builder: (context) => const Pantalla11()),
-              );
+              Navigator.pushNamed(context, '/pantalla11');
             },
           ),
         ],

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'menulateral.dart';
 
 class Pantalla9 extends StatelessWidget {
   const Pantalla9({super.key});
@@ -6,10 +7,8 @@ class Pantalla9 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text("Reto: Zona de aterrizaje"),
-      ),
-
+      appBar: AppBar(title: const Text("Reto: Zona de aterrizaje")),
+      drawer: const MenuLateral(),
       body: Align(
         alignment: Alignment.topCenter,
         child: Container(
@@ -19,17 +18,11 @@ class Pantalla9 extends StatelessWidget {
           alignment: Alignment.center,
           decoration: BoxDecoration(
             shape: BoxShape.circle,
-            border: Border.all(
-              color: Colors.orange,
-              width: 10,
-            ),
+            border: Border.all(color: Colors.orange, width: 10),
           ),
           child: const Text(
             "H",
-            style: TextStyle(
-              fontSize: 180,
-              color: Colors.orange,
-            ),
+            style: TextStyle(fontSize: 180, color: Colors.orange),
           ),
         ),
       ),

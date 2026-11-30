@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'menulateral.dart';
 
 class Pantalla2 extends StatelessWidget {
   const Pantalla2({super.key});
@@ -9,6 +10,7 @@ class Pantalla2 extends StatelessWidget {
       appBar: AppBar(
         title: const Text('Mi foto'),
       ),
+      drawer: const MenuLateral(),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
