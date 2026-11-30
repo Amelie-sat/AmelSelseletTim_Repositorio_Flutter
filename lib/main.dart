@@ -27,6 +27,7 @@ class MyApp extends StatelessWidget {
         '/pantalla9': (context) => const Pantalla9(),
         '/pantalla10': (context) => const Pantalla10(),
         '/pantalla11': (context) => const Pantalla11(),
+        '/pantalla12': (context) => const Pantalla12(),
       },
     );
   }

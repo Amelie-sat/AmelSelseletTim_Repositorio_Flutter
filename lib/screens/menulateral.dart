@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 class MenuLateral extends StatelessWidget {
@@ -117,6 +116,14 @@ class MenuLateral extends StatelessWidget {
             onTap: () {
               Navigator.of(context).pop();
               Navigator.pushNamed(context, '/pantalla11');
+            },
+          ),
+          ListTile(
+            leading: const Icon(Icons.palette),
+            title: const Text('12. Colores aleatorios'),
+            onTap: () {
+              Navigator.of(context).pop();
+              Navigator.pushNamed(context, '/pantalla12');
             },
           ),
         ],
