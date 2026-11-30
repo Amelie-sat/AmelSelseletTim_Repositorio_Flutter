@@ -10,6 +10,7 @@ import 'pantalla7.dart';
 import 'pantalla8.dart';
 import 'pantalla9.dart';
 import 'pantalla10.dart';
+import 'pantalla11.dart';
 
 class MenuLateral extends StatelessWidget {
   const MenuLateral({super.key});
@@ -128,7 +129,17 @@ class MenuLateral extends StatelessWidget {
               );
             },
           ),
-          
+
+          ListTile(
+            leading: const Icon(Icons.camera_alt),
+            title: const Text('11. Instagram'),
+            onTap: () {
+              Navigator.of(context).pop();
+              Navigator.of(context).push(
+                MaterialPageRoute(builder: (context) => const Pantalla11()),
+              );
+            },
+          ),
         ],
       ),
     );

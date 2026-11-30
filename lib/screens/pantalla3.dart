@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 class Pantalla3 extends StatelessWidget {
