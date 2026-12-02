@@ -126,6 +126,14 @@ class MenuLateral extends StatelessWidget {
               Navigator.pushNamed(context, '/pantalla12');
             },
           ),
+           ListTile(
+            leading: const Icon(Icons.videogame_asset),
+            title: const Text('13. Juego de Imágenes'),
+            onTap: () {
+              Navigator.of(context).pop();
+              Navigator.pushNamed(context, '/pantalla13');
+            },
+          ),
         ],
       ),
     );

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import 'screens.dart';
 
 void main() {
@@ -28,6 +29,7 @@ class MyApp extends StatelessWidget {
         '/pantalla10': (context) => const Pantalla10(),
         '/pantalla11': (context) => const Pantalla11(),
         '/pantalla12': (context) => const Pantalla12(),
+        '/pantalla13': (context) => const Pantalla13(),
       },
     );
   }
